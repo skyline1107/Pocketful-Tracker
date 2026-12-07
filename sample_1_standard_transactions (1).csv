@@ -1,0 +1,21 @@
+﻿date,description,amount,type,payment_method,notes
+2026-12-01,Zomato dinner,485,expense,UPI,Dinner after work
+2026-12-01,Uber ride,210,expense,UPI,Ride home
+2026-12-02,Monthly salary,52000,income,Bank transfer,December salary
+2026-12-02,BigBasket groceries,1860,expense,UPI,Weekly groceries
+2026-12-03,Netflix subscription,649,expense,Card,Monthly plan
+2026-12-03,Amazon headphones,2499,expense,Card,Online purchase
+2026-12-04,Swiggy lunch,320,expense,UPI,Lunch
+2026-12-04,Rapido ride,95,expense,UPI,Auto ride
+2026-12-05,Electricity bill,1740,expense,Net banking,Monthly bill
+2026-12-05,Freelance project payment,6500,income,Bank transfer,Side project
+2026-12-06,DMart groceries,2340,expense,Card,Household supplies
+2026-12-07,Spotify subscription,119,expense,UPI,Music subscription
+2026-12-08,Apollo pharmacy,560,expense,UPI,Medicines
+2026-12-09,Myntra clothing,1899,expense,Card,Clothing
+2026-12-10,Petrol fuel,1500,expense,UPI,Fuel
+2026-12-11,BookMyShow movie,780,expense,Card,Movie tickets
+2026-12-12,Room rent,12000,expense,Bank transfer,Monthly rent
+2026-12-13,Zomato order,720,expense,UPI,Weekend meal
+2026-12-14,Gym membership,1200,expense,UPI,Fitness
+2026-12-15,Refund from Amazon,599,income,UPI,Order refund
